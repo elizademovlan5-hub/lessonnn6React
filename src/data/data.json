@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Question 1",
+    "question": "React nədir?",
+    "explanation": "React JavaScript kitabxanasidir.",
+    "options": [
+      { "text": "Framework", "correct": false },
+      { "text": "Library", "correct": true },
+      { "text": "Database", "correct": false },
+      { "text": "Language", "correct": false }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Question 2",
+    "question": "JSX nədir?",
+    "explanation": "JSX JavaScript XML-dir.",
+    "options": [
+      { "text": "HTML", "correct": false },
+      { "text": "JavaScript XML", "correct": true },
+      { "text": "CSS", "correct": false },
+      { "text": "Node", "correct": false }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Question 3",
+    "question": "React hansı şirkət tərəfindən hazırlanıb?",
+    "explanation": "Facebook tərəfindən hazırlanıb.",
+    "options": [
+      { "text": "Google", "correct": false },
+      { "text": "Facebook", "correct": true },
+      { "text": "Apple", "correct": false },
+      { "text": "Microsoft", "correct": false }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Question 4",
+    "question": "State nə üçün istifadə olunur?",
+    "explanation": "Məlumatı saxlamaq üçün.",
+    "options": [
+      { "text": "Style", "correct": false },
+      { "text": "Data saxlamaq", "correct": true },
+      { "text": "API", "correct": false },
+      { "text": "CSS", "correct": false }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Question 5",
+    "question": "Props nə üçündür?",
+    "explanation": "Componentlər arasında məlumat ötürür.",
+    "options": [
+      { "text": "Data ötürmək", "correct": true },
+      { "text": "CSS yazmaq", "correct": false },
+      { "text": "Silmək", "correct": false },
+      { "text": "Database", "correct": false }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Question 6",
+    "question": "React-da siyahı göstərmək üçün nə istifadə olunur?",
+    "explanation": "map()",
+    "options": [
+      { "text": "for", "correct": false },
+      { "text": "map()", "correct": true },
+      { "text": "while", "correct": false },
+      { "text": "if", "correct": false }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Question 7",
+    "question": "Component nədir?",
+    "explanation": "Yenidən istifadə olunan hissədir.",
+    "options": [
+      { "text": "Variable", "correct": false },
+      { "text": "Reusable hissə", "correct": true },
+      { "text": "Array", "correct": false },
+      { "text": "Function deyil", "correct": false }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Question 8",
+    "question": "React hansı dildə yazılıb?",
+    "explanation": "JavaScript.",
+    "options": [
+      { "text": "Python", "correct": false },
+      { "text": "Java", "correct": false },
+      { "text": "JavaScript", "correct": true },
+      { "text": "C#", "correct": false }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Question 9",
+    "question": "React-da hadisələr necə yazılır?",
+    "explanation": "onClick və s.",
+    "options": [
+      { "text": "onclick", "correct": false },
+      { "text": "onClick", "correct": true },
+      { "text": "click()", "correct": false },
+      { "text": "mouse()", "correct": false }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Question 10",
+    "question": "React-da vəziyyəti dəyişən hook hansıdır?",
+    "explanation": "useState.",
+    "options": [
+      { "text": "useEffect", "correct": false },
+      { "text": "useState", "correct": true },
+      { "text": "useMemo", "correct": false },
+      { "text": "useContext", "correct": false }
+    ]
+  }
+]
